@@ -1,0 +1,67 @@
+/* Full-page background with gradient */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #8e2de2, #4a00e0);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.container {
+    width: 350px;
+    background-color: rgba(0, 0, 0, 0.7);
+    border: 2px solid white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 0 20px white;
+    text-align: center;
+}
+
+
+input {
+    height: 35px;
+    width: 80%;
+    margin-bottom: 15px;
+    padding: 5px;
+    border: none;
+    border-radius: 5px;
+    outline: none;
+    font-size: 14px;
+}
+
+
+.main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+
+h1 {
+    font-size: 28px;
+    color: white;
+    margin-bottom: 40px;
+}
+
+
+.but {
+    background-color: white;
+    color: black;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    border: none;
+    transition: 0.3s ease;
+}
+
+.but:hover {
+    transform: scale(1.1);
+    background: #6a0dad;
+    box-shadow: 0 0 10px white;
+    color: white;
+}

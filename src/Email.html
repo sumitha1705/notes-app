@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Email Validate</title>
+
+</head>
+
+<body>
+    <form onsubmit="return validateform()">
+        <center>
+            <h1>Learn Form </h1>
+            <input type="text" id="email"><br><br>
+            <button type="submit">Validate</button>
+        </center>
+    </form>
+    <script>
+        function validateform() {
+            const tem = document.getElementById('email').value;
+            if (!tem.includes('@')) {
+                alert("Invalid mailid");
+                return false;
+            }
+            else {
+                alert("Valid mail");
+                return true;
+            }
+
+        }
+    </script>
+</body>
+
+</html>
